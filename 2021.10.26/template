@@ -1,0 +1,9 @@
+#N {method}/GEN SP
+
+{atom}({scharge})/{method}/{basis}
+
+{scharge} {multi}
+{atom}
+
+{code}
+

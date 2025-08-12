@@ -1,0 +1,8 @@
+#N {method}/{basis} SP Geom=Connectivity
+
+{atom}({scharge})/{method}/{basis}
+
+{scharge} {multi}
+{atom}
+
+1
